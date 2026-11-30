@@ -15,7 +15,8 @@ const GradeShader = {
     uFringe: { value: 0.0005 },
     uFade: { value: 0 },
   },
-  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  vertexShader:
+    'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
   fragmentShader: /* glsl */ `
     precision highp float;
     uniform sampler2D tDiffuse; uniform float uHaze; uniform vec3 uHazeColor; uniform float uVignette; uniform float uFringe; uniform float uFade;
@@ -37,7 +38,8 @@ const GradeShader = {
 
 const GrainShader = {
   uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uAmount: { value: 0.035 } },
-  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+  vertexShader:
+    'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
   fragmentShader: /* glsl */ `
     precision highp float;
     uniform sampler2D tDiffuse; uniform float uTime; uniform float uAmount; varying vec2 vUv;

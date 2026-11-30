@@ -72,7 +72,10 @@ export function bakeEnvironment(renderer, sunDir) {
   mesh.scale.setScalar(0.1);
   envScene.add(mesh);
   // a soft warm card low behind the camera so fronts are not black
-  const card = new THREE.Mesh(new THREE.PlaneGeometry(60, 12), new THREE.MeshBasicMaterial({ color: new THREE.Color(0.55, 0.28, 0.16), side: THREE.DoubleSide }));
+  const card = new THREE.Mesh(
+    new THREE.PlaneGeometry(60, 12),
+    new THREE.MeshBasicMaterial({ color: new THREE.Color(0.55, 0.28, 0.16), side: THREE.DoubleSide }),
+  );
   card.position.set(0, 4, 70);
   envScene.add(card);
   const pmrem = new THREE.PMREMGenerator(renderer);
