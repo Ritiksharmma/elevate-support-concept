@@ -1113,6 +1113,11 @@ html:not(.js) .bio-photo {
   margin: 0;
 }
 
+.foot .foot-legal {
+  font-size: 12px;
+  color: var(--ink-2);
+}
+
 /* clip-path reveals: display words rise out of a clip when their block enters */
 .clip-block {
   display: block;
